@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delete Account - Noor</title>
+<style>
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f4f4f4;
+    color:#222;
+    margin:0;
+    padding:0;
+}
+.container{
+    max-width:800px;
+    margin:40px auto;
+    background:#fff;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,0,0,.1);
+}
+h1{
+    color:#1E88E5;
+}
+h2{
+    margin-top:30px;
+}
+a{
+    color:#1E88E5;
+    text-decoration:none;
+}
+.footer{
+    margin-top:30px;
+    font-size:14px;
+    color:#666;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Delete Your Noor Account</h1>
+
+<p>
+If you wish to permanently delete your Noor account and all associated personal data,
+you can request account deletion using the email below.
+</p>
+
+<h2>How to Request Deletion</h2>
+
+<ol>
+<li>Send an email to <strong>Ferdayounes@gmail.com</strong>.</li>
+<li>Use the subject: <strong>Delete My Account</strong>.</li>
+<li>Include the email address used to register in Noor.</li>
+</ol>
+
+<h2>What Will Be Deleted</h2>
+
+<ul>
+<li>Your account information.</li>
+<li>Your profile.</li>
+<li>Your personal settings.</li>
+<li>Your workout and nutrition data.</li>
+<li>All data associated with your account stored in our servers.</li>
+</ul>
+
+<h2>Data That May Be Retained</h2>
+
+<p>
+Certain information may be retained for legal, security, fraud prevention,
+or accounting purposes where required by applicable laws.
+</p>
+
+<h2>Processing Time</h2>
+
+<p>
+Deletion requests are processed within <strong>7 days</strong>.
+Once completed, your account cannot be recovered.
+</p>
+
+<h2>Need Help?</h2>
+
+<p>
+Contact us at:<br>
+<strong>Ferdayounes@gmail.com</strong>
+</p>
+
+<div class="footer">
+© 2026 Noor. All Rights Reserved.
+</div>
+
+</div>
+
+</body>
+</html>
